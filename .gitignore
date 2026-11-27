@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Databases and vault data
+*.db
+*.sqlite
+*.sqlite3
+vault/
+data/
+
+# IDE
+.vscode/
+
+# Operating system
+.DS_Store
+Thumbs.db
