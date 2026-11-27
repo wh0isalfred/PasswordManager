@@ -21,13 +21,13 @@ def generate_password(use_uppercase=True, use_lowercase=True, use_numbers=True, 
 
     #Generating the password. 
     while True:
-        password = ''
+        generated_password = ''
         for _ in range(length):
             selected_characters = secrets.choice(characters)
-            password += selected_characters
+            generated_password += selected_characters
         #validate password
-        if verify_password(password,use_uppercase,use_lowercase,use_numbers,use_symbols):
-            return password
+        if verify_password(generated_password,use_uppercase,use_lowercase,use_numbers,use_symbols):
+            return generated_password
 
 
 def verify_password(password, use_uppercase, use_lowercase, use_numbers, use_symbols):
@@ -62,4 +62,5 @@ def verify_password(password, use_uppercase, use_lowercase, use_numbers, use_sym
     return True
 
 
-print(generate_password())
+if __name__ == "__main__":
+    print(generate_password())
