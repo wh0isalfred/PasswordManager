@@ -79,7 +79,7 @@ On first launch, you'll be asked to create a master password. You'll use it to u
 
 I documented the reasoning behind the cryptographic choices, how the different components work, and what I learned while building this.
 
-**[Read my learning notes](docs/learning-notes.md)**
+**[Read my learning notes](docs/myLearningNote.md)**
 
 ## Very very important SECURITY NOTE
 
